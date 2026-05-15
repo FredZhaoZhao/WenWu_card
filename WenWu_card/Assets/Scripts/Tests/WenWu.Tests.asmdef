@@ -1,0 +1,38 @@
+﻿{
+    "name":  "WenWu.Tests",
+    "rootNamespace":  "WenWu.Tests",
+    "references":  [
+                       "WenWu.Core",
+                       "WenWu.Cards",
+                       "WenWu.Scoring",
+                       "WenWu.Jokers",
+                       "WenWu.Bonds",
+                       "WenWu.Factions",
+                       "WenWu.Sutras",
+                       "WenWu.Run",
+                       "WenWu.GameLoop",
+                       "WenWu.UI",
+                       "WenWu.Theme",
+                       "WenWu.Editor",
+                       "nunit.framework"
+                   ],
+    "includePlatforms":  [
+                             "Editor"
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  false,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}

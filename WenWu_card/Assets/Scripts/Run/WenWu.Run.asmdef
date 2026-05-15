@@ -1,0 +1,32 @@
+﻿{
+    "name":  "WenWu.Run",
+    "rootNamespace":  "WenWu.Run",
+    "references":  [
+                       "WenWu.Core",
+                       "WenWu.Cards",
+                       "WenWu.Scoring",
+                       "WenWu.Jokers",
+                       "WenWu.Bonds",
+                       "WenWu.Factions",
+                       "WenWu.Sutras"
+                   ],
+    "includePlatforms":  [
+
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}

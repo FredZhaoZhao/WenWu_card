@@ -1,0 +1,27 @@
+﻿{
+    "name":  "WenWu.Factions",
+    "rootNamespace":  "WenWu.Factions",
+    "references":  [
+                       "WenWu.Core",
+                       "WenWu.Jokers"
+                   ],
+    "includePlatforms":  [
+
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}

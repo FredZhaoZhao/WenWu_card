@@ -1,0 +1,26 @@
+﻿{
+    "name":  "WenWu.Cards",
+    "rootNamespace":  "WenWu.Cards",
+    "references":  [
+                       "WenWu.Core"
+                   ],
+    "includePlatforms":  [
+
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}

@@ -1,0 +1,34 @@
+﻿{
+    "name":  "WenWu.Editor",
+    "rootNamespace":  "WenWu.Editor",
+    "references":  [
+                       "WenWu.Core",
+                       "WenWu.Cards",
+                       "WenWu.Scoring",
+                       "WenWu.Jokers",
+                       "WenWu.Bonds",
+                       "WenWu.Factions",
+                       "WenWu.Sutras",
+                       "WenWu.Run",
+                       "WenWu.Theme"
+                   ],
+    "includePlatforms":  [
+                             "Editor"
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}

@@ -1,0 +1,28 @@
+﻿{
+    "name":  "WenWu.UI",
+    "rootNamespace":  "WenWu.UI",
+    "references":  [
+                       "WenWu.Run",
+                       "WenWu.GameLoop",
+                       "WenWu.Theme"
+                   ],
+    "includePlatforms":  [
+
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}

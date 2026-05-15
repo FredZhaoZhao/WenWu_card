@@ -1,0 +1,26 @@
+﻿{
+    "name":  "WenWu.Theme",
+    "rootNamespace":  "WenWu.Theme",
+    "references":  [
+                       "WenWu.Core"
+                   ],
+    "includePlatforms":  [
+
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}

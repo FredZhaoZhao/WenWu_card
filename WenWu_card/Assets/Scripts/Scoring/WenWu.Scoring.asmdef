@@ -1,0 +1,27 @@
+﻿{
+    "name":  "WenWu.Scoring",
+    "rootNamespace":  "WenWu.Scoring",
+    "references":  [
+                       "WenWu.Core",
+                       "WenWu.Cards"
+                   ],
+    "includePlatforms":  [
+
+                         ],
+    "excludePlatforms":  [
+
+                         ],
+    "allowUnsafeCode":  false,
+    "overrideReferences":  false,
+    "precompiledReferences":  [
+
+                              ],
+    "autoReferenced":  true,
+    "defineConstraints":  [
+
+                          ],
+    "versionDefines":  [
+
+                       ],
+    "noEngineReferences":  false
+}
